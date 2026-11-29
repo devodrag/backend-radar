@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) BACKEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>RADAR // 2026-11-28</b></h1>
+  <h1><b>RADAR // 2026-11-29</b></h1>
   <p>Curated telemetry on distributed systems, high-concurrency tooling, and top engineering news.</p>
 </div>
 
@@ -9,14 +9,14 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[sergeijang/windows-11-activator](https://github.com/sergeijang/windows-11-activator)** (`★ 377`)
-  _Windows 11 Activator — Windows 11 Activator_
-
-- **[lindawu10389/stable-cascade-stage-a-pro-patcher-installer](https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer)** (`★ 358`)
-  _Stable Cascade: stage a.safetensors — Stable Cascade: stage a.safetensors Portable & Windows Setup_
-
-- **[agentnativeinc/v2](https://github.com/agentnativeinc/v2)** (`★ 343`)
+- **[agentnativeinc/v2](https://github.com/agentnativeinc/v2)** (`★ 435`)
   _Version control for video projects made with coding agents_
+
+- **[fzakaria/tabc](https://github.com/fzakaria/tabc)** (`★ 296`)
+  _An OCI runtime that runs each container in a browser tab._
+
+- **[fzakaria/tabernetes](https://github.com/fzakaria/tabernetes)** (`★ 245`)
+  _A Kubernetes cluster whose nodes are browser tabs_
 
 #### **C++**
 - **[Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer)** (`★ 1620`)
@@ -29,7 +29,7 @@
   _Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers._
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38145`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38151`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
 - **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7432`)
@@ -42,21 +42,21 @@
 - **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** (`★ 1800`)
   _Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications._
 
-- **[Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager)** (`★ 1725`)
+- **[Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager)** (`★ 1727`)
   _Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing._
 
-- **[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows)** (`★ 1422`)
+- **[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows)** (`★ 1428`)
   _Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more._
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) &nbsp; `▲ 181 pts` &nbsp; `💬 67`
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) &nbsp; `▲ 36 pts` &nbsp; `💬 15`
-- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) &nbsp; `▲ 967 pts` &nbsp; `💬 397`
-- [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) &nbsp; `▲ 172 pts` &nbsp; `💬 63`
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) &nbsp; `▲ 878 pts` &nbsp; `💬 327`
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) &nbsp; `▲ 288 pts` &nbsp; `💬 130`
+- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) &nbsp; `▲ 53 pts` &nbsp; `💬 38`
+- [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/) &nbsp; `▲ 60 pts` &nbsp; `💬 16`
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) &nbsp; `▲ 54 pts` &nbsp; `💬 10`
+- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) &nbsp; `▲ 130 pts` &nbsp; `💬 71`
 
 ---
 
