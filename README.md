@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) BACKEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>RADAR // 2026-11-30</b></h1>
+  <h1><b>RADAR // 2026-12-02</b></h1>
   <p>Curated telemetry on distributed systems, high-concurrency tooling, and top engineering news.</p>
 </div>
 
@@ -9,54 +9,54 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** (`★ 985`)
+- **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** (`★ 1458`)
   _Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机_
 
-- **[fzakaria/tabc](https://github.com/fzakaria/tabc)** (`★ 355`)
-  _An OCI runtime that runs each container in a browser tab._
-
-- **[fzakaria/tabernetes](https://github.com/fzakaria/tabernetes)** (`★ 306`)
+- **[fzakaria/tabernetes](https://github.com/fzakaria/tabernetes)** (`★ 337`)
   _A Kubernetes cluster whose nodes are browser tabs_
 
+- **[CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)** (`★ 246`)
+  _Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console_
+
 #### **C++**
-- **[Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer)** (`★ 1819`)
-  _Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback._
+- **[owl663/minecraft-overlay-x64](https://github.com/owl663/minecraft-overlay-x64)** (`★ 452`)
+  _Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats, Minecraft Hack, Minecraft Trainer, Minecraft Mod Menu, Minecraft ESP Aimbot Wallhack Overlay, Minecraft Overlay_
 
-- **[mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm)** (`★ 1743`)
-  _Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers._
+- **[billyprice811/honkai-star-rail-overlay-x64](https://github.com/billyprice811/honkai-star-rail-overlay-x64)** (`★ 305`)
+  _Honkai: Star Rail, HSR Cheat, HSR Hack Auto Farm Trainer, Honkai Star Rail Cheat, Honkai Star Rail Cheats, Honkai Star Rail Hack, Honkai Star Rail Trainer, Honkai Star Rail Mod Menu, Honkai Star Rail ESP Aimbot Wallhack Overlay, Honkai Star Rail Overlay_
 
-- **[riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica)** (`★ 1741`)
-  _Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects._
+- **[Travis4951/overwatch-cheat](https://github.com/Travis4951/overwatch-cheat)** (`★ 302`)
+  _Overwatch 2 Cheat, Overwatch Cheat, OW2 Cheat Aimbot ESP, Overwatch Cheat, Overwatch Cheats, Overwatch Hack, Overwatch Trainer, Overwatch Mod Menu, Overwatch ESP Aimbot Wallhack Overlay, Overwatch Cheat_
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38156`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38167`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
-- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7432`)
+- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7433`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4944`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4942`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** (`★ 1977`)
-  _Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications._
+- **[RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa)** (`★ 380`)
+  _Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo._
 
-- **[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows)** (`★ 1634`)
-  _Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more._
+- **[BlendEgretJudge/PClabs](https://github.com/BlendEgretJudge/PClabs)** (`★ 319`)
+  _No description provided._
 
-- **[Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows)** (`★ 1510`)
-  _Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management._
+- **[saintaddyy/discord-tunnel](https://github.com/saintaddyy/discord-tunnel)** (`★ 260`)
+  _Tunnel: Discord без блокировок — переключатель обхода (zapret) прямо в окне звонка. Windows 10/11._
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) &nbsp; `▲ 486 pts` &nbsp; `💬 267`
-- [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/) &nbsp; `▲ 374 pts` &nbsp; `💬 124`
-- [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) &nbsp; `▲ 62 pts` &nbsp; `💬 33`
-- [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0) &nbsp; `▲ 330 pts` &nbsp; `💬 62`
-- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) &nbsp; `▲ 14 pts` &nbsp; `💬 2`
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) &nbsp; `▲ 915 pts` &nbsp; `💬 385`
+- [Advent of Code 2026](https://adventofcode.com/) &nbsp; `▲ 346 pts` &nbsp; `💬 504`
+- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers) &nbsp; `▲ 117 pts` &nbsp; `💬 32`
+- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) &nbsp; `▲ 420 pts` &nbsp; `💬 104`
+- [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) &nbsp; `▲ 860 pts` &nbsp; `💬 328`
 
 ---
 
