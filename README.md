@@ -9,7 +9,7 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** (`★ 1250`)
+- **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** (`★ 1272`)
   _去你妈的限速，百度网盘不限速下载！_
 
 - **[Licoy/huncrow](https://github.com/Licoy/huncrow)** (`★ 177`)
@@ -19,44 +19,44 @@
   _Turn a Raspberry Pi into a WiFi access point that sends everything through a VPN. Web panel, kill switch, Double VPN._
 
 #### **C++**
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** (`★ 4148`)
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** (`★ 4430`)
   _Run macOS applications on your Windows desktop, with a background runtime and integrated app windows._
 
-- **[3kh0/portal-2](https://github.com/3kh0/portal-2)** (`★ 645`)
+- **[3kh0/portal-2](https://github.com/3kh0/portal-2)** (`★ 657`)
   _The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine._
 
-- **[imbbbbb/bb-cast](https://github.com/imbbbbb/bb-cast)** (`★ 351`)
+- **[imbbbbb/bb-cast](https://github.com/imbbbbb/bb-cast)** (`★ 358`)
   _Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控_
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38204`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38206`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
 - **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7427`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4936`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4935`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[Duneholy/ctrl_wheel](https://github.com/Duneholy/ctrl_wheel)** (`★ 205`)
+- **[Duneholy/ctrl_wheel](https://github.com/Duneholy/ctrl_wheel)** (`★ 208`)
   _Enhanced Ctrl+V for handling Markdown files and LLM responses._
 
 - **[cjakey188-sketch/CCMonitor](https://github.com/cjakey188-sketch/CCMonitor)** (`★ 144`)
   _面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and process kill-switch for Claude Code CLI._
 
-- **[shanselman/opencalendarcompanion](https://github.com/shanselman/opencalendarcompanion)** (`★ 126`)
+- **[shanselman/opencalendarcompanion](https://github.com/shanselman/opencalendarcompanion)** (`★ 129`)
   _An open-source homage to the Microsoft 365 Calendar companion: a tiny read-only taskbar calendar with Join buttons_
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) &nbsp; `▲ 120 pts` &nbsp; `💬 55`
-- [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) &nbsp; `▲ 116 pts` &nbsp; `💬 24`
-- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) &nbsp; `▲ 297 pts` &nbsp; `💬 82`
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) &nbsp; `▲ 1172 pts` &nbsp; `💬 781`
-- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) &nbsp; `▲ 319 pts` &nbsp; `💬 102`
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) &nbsp; `▲ 728 pts` &nbsp; `💬 279`
+- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) &nbsp; `▲ 58 pts` &nbsp; `💬 6`
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) &nbsp; `▲ 381 pts` &nbsp; `💬 67`
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) &nbsp; `▲ 39 pts` &nbsp; `💬 2`
+- [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion) &nbsp; `▲ 41 pts` &nbsp; `💬 11`
 
 ---
 
