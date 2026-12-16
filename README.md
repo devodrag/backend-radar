@@ -9,54 +9,54 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 493`)
+- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 506`)
   _Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi._
 
-- **[openface-ai/openface](https://github.com/openface-ai/openface)** (`★ 483`)
+- **[openface-ai/openface](https://github.com/openface-ai/openface)** (`★ 488`)
   _No description provided._
 
-- **[grahamhelton/atel](https://github.com/grahamhelton/atel)** (`★ 223`)
+- **[grahamhelton/atel](https://github.com/grahamhelton/atel)** (`★ 231`)
   _Project-local agent telemetry, stored in SQLite_
 
 #### **C++**
-- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** (`★ 2073`)
+- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** (`★ 2099`)
   _Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene._
 
-- **[chasmlol/reflex2-framewarp-reshade](https://github.com/chasmlol/reflex2-framewarp-reshade)** (`★ 408`)
+- **[chasmlol/reflex2-framewarp-reshade](https://github.com/chasmlol/reflex2-framewarp-reshade)** (`★ 415`)
   _ReShade add-on that runs NVIDIA Reflex 2 Frame Warp (the runtime THE FINALS ships) in Cyberpunk 2077. No NVIDIA files included._
 
-- **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 293`)
+- **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 296`)
   _Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems._
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38281`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38282`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
-- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7426`)
+- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7427`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4919`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4918`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
 - **[matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp)** (`★ 344`)
   _Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito._
 
-- **[ycnaFancy/dshlauncher](https://github.com/ycnaFancy/dshlauncher)** (`★ 222`)
+- **[ycnaFancy/dshlauncher](https://github.com/ycnaFancy/dshlauncher)** (`★ 229`)
   _No description provided._
 
-- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 192`)
-  _SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases_
+- **[loris23-byte/windows-app-volume-mixer](https://github.com/loris23-byte/windows-app-volume-mixer)** (`★ 217`)
+  _Open-source Windows volume mixer for per-app audio control, playback devices, hotkeys and audio levels._
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) &nbsp; `▲ 124 pts` &nbsp; `💬 52`
-- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) &nbsp; `▲ 152 pts` &nbsp; `💬 46`
-- [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) &nbsp; `▲ 99 pts` &nbsp; `💬 32`
-- [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815) &nbsp; `▲ 118 pts` &nbsp; `💬 37`
-- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) &nbsp; `▲ 170 pts` &nbsp; `💬 68`
+- [The end of Anna's Archive](https://annas-archive.gl/) &nbsp; `▲ 1993 pts` &nbsp; `💬 451`
+- [Own Your Phone Initiative](https://www.ownyourphone.org/) &nbsp; `▲ 531 pts` &nbsp; `💬 175`
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) &nbsp; `▲ 195 pts` &nbsp; `💬 81`
+- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) &nbsp; `▲ 281 pts` &nbsp; `💬 78`
+- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) &nbsp; `▲ 217 pts` &nbsp; `💬 63`
 
 ---
 
