@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) BACKEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>RADAR // 2026-12-17</b></h1>
+  <h1><b>RADAR // 2026-12-18</b></h1>
   <p>Curated telemetry on distributed systems, high-concurrency tooling, and top engineering news.</p>
 </div>
 
@@ -9,24 +9,24 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 541`)
+- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 560`)
   _Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi._
 
-- **[challmy/Sharkode](https://github.com/challmy/Sharkode)** (`★ 299`)
+- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** (`★ 427`)
+  _Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP._
+
+- **[challmy/Sharkode](https://github.com/challmy/Sharkode)** (`★ 373`)
   _用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only._
 
-- **[grahamhelton/atel](https://github.com/grahamhelton/atel)** (`★ 242`)
-  _Project-local agent telemetry, stored in SQLite_
-
 #### **C++**
-- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** (`★ 2194`)
-  _Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene._
-
-- **[chasmlol/reflex2-framewarp-reshade](https://github.com/chasmlol/reflex2-framewarp-reshade)** (`★ 438`)
-  _ReShade add-on that runs NVIDIA Reflex 2 Frame Warp (the runtime THE FINALS ships) in Cyberpunk 2077. No NVIDIA files included._
-
-- **[nyosegawa/irodori-cpu](https://github.com/nyosegawa/irodori-cpu)** (`★ 320`)
+- **[nyosegawa/irodori-cpu](https://github.com/nyosegawa/irodori-cpu)** (`★ 340`)
   _CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse_
+
+- **[cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide)** (`★ 334`)
+  _Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts._
+
+- **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 304`)
+  _Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems._
 
 #### **PYTHON**
 - **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38291`)
@@ -35,28 +35,28 @@
 - **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7428`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4917`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4914`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[ycnaFancy/dshlauncher](https://github.com/ycnaFancy/dshlauncher)** (`★ 371`)
-  _No description provided._
-
-- **[matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp)** (`★ 344`)
-  _Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito._
-
-- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 329`)
+- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 331`)
   _SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases_
+
+- **[loris23-byte/windows-app-volume-mixer](https://github.com/loris23-byte/windows-app-volume-mixer)** (`★ 241`)
+  _Open-source Windows volume mixer for per-app audio control, playback devices, hotkeys and audio levels._
+
+- **[castor639/airglide](https://github.com/castor639/airglide)** (`★ 228`)
+  _Open Source Skydive_
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) &nbsp; `▲ 576 pts` &nbsp; `💬 186`
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) &nbsp; `▲ 1072 pts` &nbsp; `💬 289`
-- [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227) &nbsp; `▲ 81 pts` &nbsp; `💬 14`
-- [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html) &nbsp; `▲ 170 pts` &nbsp; `💬 110`
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) &nbsp; `▲ 710 pts` &nbsp; `💬 394`
+- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) &nbsp; `▲ 47 pts` &nbsp; `💬 18`
+- [The Hacker News community in your city](https://meet.hn) &nbsp; `▲ 481 pts` &nbsp; `💬 156`
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) &nbsp; `▲ 102 pts` &nbsp; `💬 37`
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) &nbsp; `▲ 306 pts` &nbsp; `💬 82`
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) &nbsp; `▲ 1434 pts` &nbsp; `💬 352`
 
 ---
 
