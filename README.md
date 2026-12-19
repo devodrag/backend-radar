@@ -9,54 +9,54 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** (`★ 913`)
+- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** (`★ 1005`)
   _Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP._
 
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 563`)
+- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 565`)
   _Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi._
 
-- **[KJGX66F/HomeGuardian](https://github.com/KJGX66F/HomeGuardian)** (`★ 229`)
+- **[KJGX66F/HomeGuardian](https://github.com/KJGX66F/HomeGuardian)** (`★ 249`)
   _住宅守护：WARP MASQUE + 家宽住宅IP链式守护，双连接、智能分流、本机零日志_
 
 #### **C++**
-- **[cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide)** (`★ 357`)
+- **[cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide)** (`★ 372`)
   _Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts._
 
-- **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 306`)
+- **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 307`)
   _Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems._
 
-- **[skicarver522/VI-Emotes](https://github.com/skicarver522/VI-Emotes)** (`★ 292`)
-  _VI Emotes | Fortnite-style emote wheel and custom skeletal pose engine for GTA VI (build 1.0.2.1)_
+- **[Diamonblack/SkiDownhillLegends](https://github.com/Diamonblack/SkiDownhillLegends)** (`★ 306`)
+  _Ski Downhill Legends | Alpine downhill racing in Unreal Engine 5.9 and C++_
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38289`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38293`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
-- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7428`)
+- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7429`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4914`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4913`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 339`)
+- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 341`)
   _SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases_
 
-- **[castor639/airglide](https://github.com/castor639/airglide)** (`★ 277`)
+- **[castor639/airglide](https://github.com/castor639/airglide)** (`★ 287`)
   _Open Source Skydive_
 
-- **[sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)** (`★ 142`)
+- **[sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)** (`★ 154`)
   _Color-code Windows 11 folders, add custom icons and cover art, and undo a whole batch. Free, open source and portable. Works offline._
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) &nbsp; `▲ 1213 pts` &nbsp; `💬 329`
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) &nbsp; `▲ 574 pts` &nbsp; `💬 177`
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) &nbsp; `▲ 269 pts` &nbsp; `💬 141`
-- [The Missing IBM Slides](https://mylesmarino.com/posts/ibm) &nbsp; `▲ 63 pts` &nbsp; `💬 5`
-- [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html) &nbsp; `▲ 24 pts` &nbsp; `💬 0`
+- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) &nbsp; `▲ 76 pts` &nbsp; `💬 10`
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) &nbsp; `▲ 1266 pts` &nbsp; `💬 345`
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) &nbsp; `▲ 1448 pts` &nbsp; `💬 574`
+- [The Law of Leaky Abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/) &nbsp; `▲ 47 pts` &nbsp; `💬 10`
+- [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) &nbsp; `▲ 136 pts` &nbsp; `💬 133`
 
 ---
 
