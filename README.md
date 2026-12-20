@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) BACKEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>RADAR // 2026-12-19</b></h1>
+  <h1><b>RADAR // 2026-12-20</b></h1>
   <p>Curated telemetry on distributed systems, high-concurrency tooling, and top engineering news.</p>
 </div>
 
@@ -9,54 +9,54 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** (`★ 1005`)
+- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** (`★ 1124`)
   _Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP._
 
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 565`)
+- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** (`★ 568`)
   _Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi._
 
-- **[KJGX66F/HomeGuardian](https://github.com/KJGX66F/HomeGuardian)** (`★ 249`)
-  _住宅守护：WARP MASQUE + 家宽住宅IP链式守护，双连接、智能分流、本机零日志_
+- **[manifold-security/chicane](https://github.com/manifold-security/chicane)** (`★ 141`)
+  _Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go._
 
 #### **C++**
-- **[cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide)** (`★ 372`)
-  _Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts._
+- **[voyager-so/physika](https://github.com/voyager-so/physika)** (`★ 544`)
+  _Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake_
 
 - **[ardov/lumos-ar](https://github.com/ardov/lumos-ar)** (`★ 307`)
   _Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems._
 
-- **[Diamonblack/SkiDownhillLegends](https://github.com/Diamonblack/SkiDownhillLegends)** (`★ 306`)
-  _Ski Downhill Legends | Alpine downhill racing in Unreal Engine 5.9 and C++_
+- **[skicarver522/VI-Emotes](https://github.com/skicarver522/VI-Emotes)** (`★ 307`)
+  _VI Emotes | Fortnite-style emote wheel and custom skeletal pose engine for GTA VI (build 1.0.2.1)_
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38293`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38294`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
-- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7429`)
+- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7430`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4913`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4912`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[PlaySixM/launcher](https://github.com/PlaySixM/launcher)** (`★ 341`)
-  _SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases_
-
-- **[castor639/airglide](https://github.com/castor639/airglide)** (`★ 287`)
+- **[castor639/airglide](https://github.com/castor639/airglide)** (`★ 296`)
   _Open Source Skydive_
 
-- **[sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)** (`★ 154`)
-  _Color-code Windows 11 folders, add custom icons and cover art, and undo a whole batch. Free, open source and portable. Works offline._
+- **[nyxflarewave-gif/codex-switcher-tool](https://github.com/nyxflarewave-gif/codex-switcher-tool)** (`★ 146`)
+  _Codex account switcher and quota monitor for Windows. Compare 5-hour and weekly usage limits across multiple ChatGPT accounts. Pin profiles and sort the rest by quota. Auto-switch and auto-resume for Codex Desktop. Несколько аккаунтов Codex в одном окне. Сразу видны лимиты и время сброса. Ручное переключение, автосмена и автопродолжение чатов._
+
+- **[NVTR-Dev/NVTR](https://github.com/NVTR-Dev/NVTR)** (`★ 131`)
+  _Attempting to make Nvidia's software and drivers less terrible by modifying how information is logged. _
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) &nbsp; `▲ 76 pts` &nbsp; `💬 10`
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) &nbsp; `▲ 1266 pts` &nbsp; `💬 345`
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) &nbsp; `▲ 1448 pts` &nbsp; `💬 574`
-- [The Law of Leaky Abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/) &nbsp; `▲ 47 pts` &nbsp; `💬 10`
-- [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) &nbsp; `▲ 136 pts` &nbsp; `💬 133`
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) &nbsp; `▲ 198 pts` &nbsp; `💬 41`
+- [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) &nbsp; `▲ 32 pts` &nbsp; `💬 11`
+- [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif) &nbsp; `▲ 43 pts` &nbsp; `💬 14`
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) &nbsp; `▲ 440 pts` &nbsp; `💬 199`
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) &nbsp; `▲ 278 pts` &nbsp; `💬 225`
 
 ---
 
