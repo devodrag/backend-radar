@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) BACKEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>RADAR // 2026-12-29</b></h1>
+  <h1><b>RADAR // 2026-12-30</b></h1>
   <p>Curated telemetry on distributed systems, high-concurrency tooling, and top engineering news.</p>
 </div>
 
@@ -9,54 +9,54 @@
 ### <code>( 01 ) // TRENDING REPOSITORIES</code>
 
 #### **GO**
-- **[yetone/alma](https://github.com/yetone/alma)** (`★ 8029`)
+- **[yetone/alma](https://github.com/yetone/alma)** (`★ 8207`)
   _AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android_
 
-- **[imetn/homelab-os](https://github.com/imetn/homelab-os)** (`★ 1197`)
-  _OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways_
+- **[ombrine/ombrine](https://github.com/ombrine/ombrine)** (`★ 146`)
+  _The Ombrine web browser_
 
-- **[taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)** (`★ 404`)
-  _GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions_
+- **[majd/hermes](https://github.com/majd/hermes)** (`★ 120`)
+  _A command-line tool that decrypts licensed ipa app packages. Educational research only._
 
 #### **C++**
-- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** (`★ 2368`)
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** (`★ 2978`)
   _Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel._
 
-- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** (`★ 2051`)
+- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** (`★ 2115`)
   _FTLC is a C and C++ compiler_
 
-- **[Meenic/firing-order](https://github.com/Meenic/firing-order)** (`★ 607`)
-  _Engines you can drive from your terminal. Every sound is simulated live in C++_
+- **[WindySha/WinDroid](https://github.com/WindySha/WinDroid)** (`★ 884`)
+  _Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine._
 
 #### **PYTHON**
-- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38367`)
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)** (`★ 38368`)
   _Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA..._
 
-- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7431`)
+- **[sparckles/Robyn](https://github.com/sparckles/Robyn)** (`★ 7432`)
   _Robyn is a Super Fast Async Python Web Framework with a Rust runtime._
 
-- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4893`)
+- **[Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore)** (`★ 4892`)
   _The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFLOPs budgeting, and federated weight aggregation using FedAvg._
 
 #### **C# / .NET**
-- **[Itskorrah/system-lens](https://github.com/Itskorrah/system-lens)** (`★ 346`)
+- **[Itskorrah/system-lens](https://github.com/Itskorrah/system-lens)** (`★ 432`)
   _Understand, control and optimise your Windows PC. A free, open-source, local-first desktop app that explains what it finds and shows every change before making it._
 
-- **[Geevo/CushtyUI](https://github.com/Geevo/CushtyUI)** (`★ 295`)
+- **[Geevo/CushtyUI](https://github.com/Geevo/CushtyUI)** (`★ 314`)
   _A GPU-drawn UI framework for C# and .NET, built for NativeAOT: small single-file desktop apps for Windows, Linux and macOS._
 
-- **[miniongk/PawCursor](https://github.com/miniongk/PawCursor)** (`★ 267`)
+- **[miniongk/PawCursor](https://github.com/miniongk/PawCursor)** (`★ 273`)
   _Windows 离线桌面伙伴 · 小猫、卜卜、五球和双宠追逐 | Offline desktop companions for Windows · An unofficial project for Mayday fans_
 
 ---
 
 ### <code>( 02 ) // ENGINEERING NEWS & DISCUSSIONS</code>
 
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) &nbsp; `▲ 467 pts` &nbsp; `💬 140`
-- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) &nbsp; `▲ 1427 pts` &nbsp; `💬 731`
-- [Europe's Electricity, Live](https://380kv.eu/) &nbsp; `▲ 503 pts` &nbsp; `💬 211`
-- [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) &nbsp; `▲ 79 pts` &nbsp; `💬 3`
-- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) &nbsp; `▲ 107 pts` &nbsp; `💬 16`
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) &nbsp; `▲ 1212 pts` &nbsp; `💬 534`
+- [Why is it so hard to buy things that work? (2022)](https://danluu.com/nothing-works/) &nbsp; `▲ 56 pts` &nbsp; `💬 32`
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) &nbsp; `▲ 109 pts` &nbsp; `💬 71`
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) &nbsp; `▲ 109 pts` &nbsp; `💬 39`
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) &nbsp; `▲ 168 pts` &nbsp; `💬 63`
 
 ---
 
